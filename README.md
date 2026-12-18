@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello world, I'm PortlandZimmerman 🌌
 
-<!--
-**PortlandZimmerman/PortlandZimmerman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · native Malay, fluent Spanish
 
-Here are some ideas to get you started:
+Open-source maintainer | HTML & CSS | Thai & Italian speaker | vinyl records
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Fun fact:** I have a folder called misc that I never open.
+
+**Daily drivers:** PHP, Python, Python & FastAPI, Rust, Java & Kotlin, C#, C++ & Python
+
+**Currently:** Exploring clean code; Learning Ruby and TypeScript; Around Detroit, United States.
+
+**Interests:** testing, clean code and CLI design
+
+**Who am I:** Full-stack developer · Python, Go & Rust.
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
